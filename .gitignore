@@ -1,0 +1,14 @@
+# Environment variables (contains local db credentials/keys)
+.env
+
+# Python cache & virtual environments
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Streamlit config/cache
+.streamlit/
+
+# OS specific files
+.DS_Store
